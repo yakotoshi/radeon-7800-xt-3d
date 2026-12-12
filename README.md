@@ -14,13 +14,13 @@ Lift off the shroud and heatsink to find the Navi 32 GPU surrounded by eight mem
 
 Select, remove and rotate any of the **2,133 parts**. Each part comes with a short explanation and a deeper look under “How it works”.
 
-[![Exploded view, GPU and components on the back of the PCB](explore.png)](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=en)
+<a href="https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=en&amp;view=exploded"><picture><source media="(prefers-reduced-motion: reduce)" srcset="explore.png"><img src="teardown.webp" width="100%" alt="Exploded view, GPU and components on the back of the PCB"></picture></a>
 
 ### Try it in a minute
 
 1. Select **Start tour**. The silent tour lasts 2 minutes and 17 seconds.
-2. Pause around **0:42** as the heatsink lifts off.
-3. Open **Parts** and search for **0408**. Select the ceramic capacitor to zoom in.
+2. Pause around [**0:42**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=en&t=42) as the heatsink lifts off.
+3. Open **Parts** and search for [**0408**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=en&t=42&part=0408). Select the ceramic capacitor to zoom in.
 4. Choose **Detach**. A dotted line shows where the part belongs. Use **Isolate** to see its contacts up close.
 5. Select **Resume**. The capacitor goes back in place and the heatsink continues moving from the same point.
 
