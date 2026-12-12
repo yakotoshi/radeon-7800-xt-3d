@@ -14,13 +14,13 @@ Muhafazayı ve soğutucuyu kaldırarak sekiz bellek yongasıyla çevrili Navi 32
 
 **2.133 parçadan** herhangi birini seçebilir, sökebilir ve döndürebilirsiniz. Her parçanın kısa bir açıklaması vardır. “Nasıl çalışır?” bölümünde ayrıntıları bulabilirsiniz.
 
-[![Ayrık görünüm, GPU ve PCB'nin arka yüzündeki bileşenler](../explore.png)](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=tr)
+<a href="https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=tr&amp;view=exploded"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../explore.png"><img src="../teardown.webp" width="100%" alt="Ayrık görünüm, GPU ve PCB'nin arka yüzündeki bileşenler"></picture></a>
 
 ### Bir dakikada deneyin
 
 1. **Turu başlat** seçeneğine basın. Sessiz tur 2 dakika 17 saniye sürer.
-2. Soğutucu kalkarken, **0:42** civarında duraklatın.
-3. **Parçalar** menüsünde **0408** araması yapın. Yaklaşmak için seramik kondansatörü seçin.
+2. Soğutucu kalkarken, [**0:42**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=tr&t=42) civarında duraklatın.
+3. **Parçalar** menüsünde [**0408**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=tr&t=42&part=0408) araması yapın. Yaklaşmak için seramik kondansatörü seçin.
 4. **Sök** seçeneğine basın. Kesikli çizgi parçanın yerini gösterir. Kontakları yakından incelemek için **Tek göster** seçeneğini kullanın.
 5. **Devam et** seçeneğine basın. Kondansatör yerine döner ve soğutucu kaldığı noktadan hareket etmeye devam eder.
 

@@ -14,13 +14,13 @@ Retire a carenagem e o dissipador para encontrar a GPU Navi 32 cercada por oito 
 
 Selecione, remova e gire qualquer uma das **2.133 peças**. Cada peça tem uma explicação breve e outra mais detalhada em “Como funciona”.
 
-[![Vista explodida, GPU e componentes no verso do circuito impresso](../explore.png)](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=pt)
+<a href="https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=pt&amp;view=exploded"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../explore.png"><img src="../teardown.webp" width="100%" alt="Vista explodida, GPU e componentes no verso do circuito impresso"></picture></a>
 
 ### Teste em um minuto
 
 1. Selecione **Iniciar visita**. A visita sem som dura 2 minutos e 17 segundos.
-2. Pause por volta de **0:42** enquanto o dissipador se afasta da placa.
-3. Abra **Peças** e procure **0408**. Selecione o capacitor cerâmico para ampliar a vista.
+2. Pause por volta de [**0:42**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=pt&t=42) enquanto o dissipador se afasta da placa.
+3. Abra **Peças** e procure [**0408**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=pt&t=42&part=0408). Selecione o capacitor cerâmico para ampliar a vista.
 4. Selecione **Remover**. Uma linha pontilhada mostra a posição original. Use **Isolar** para ver os contatos de perto.
 5. Selecione **Continuar**. O capacitor volta ao lugar e o dissipador continua o movimento a partir do mesmo ponto.
 

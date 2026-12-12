@@ -14,13 +14,13 @@
 
 **2,133点の部品**を一つずつ選び、取り外して回転できます。各部品には短い説明があり、「仕組み」を開くと詳しい解説も読めます。
 
-[![分解図、GPU、基板裏面の部品](../explore.png)](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=ja)
+<a href="https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=ja&amp;view=exploded"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../explore.png"><img src="../teardown.webp" width="100%" alt="分解図、GPU、基板裏面の部品"></picture></a>
 
 ### 1分で試してみる
 
 1. **ツアー開始**を選びます。無音のツアーは2分17秒です。
-2. ヒートシンクが浮き上がる **0:42** ごろに一時停止します。
-3. **部品**を開き、**0408** を検索します。セラミックコンデンサーを選ぶと拡大されます。
+2. ヒートシンクが浮き上がる [**0:42**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=ja&t=42) ごろに一時停止します。
+3. **部品**を開き、[**0408**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=ja&t=42&part=0408) を検索します。セラミックコンデンサーを選ぶと拡大されます。
 4. **取り外す**を選ぶと、元の取り付け位置が点線で示されます。**単体表示**で端子を間近から観察できます。
 5. **再開**を選びます。コンデンサーが元の位置に戻り、ヒートシンクは中断した位置から動き始めます。
 

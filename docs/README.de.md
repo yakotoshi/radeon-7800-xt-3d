@@ -14,13 +14,13 @@ Nimm die Abdeckung und den Kühlkörper ab. Rund um die Navi-32-GPU liegen acht 
 
 Du kannst jedes der **2.133 Bauteile** auswählen, abnehmen und drehen. Zu jedem gibt es eine kurze Erklärung und technische Details unter „So funktioniert es“.
 
-[![Explosionsansicht, GPU und Bauteile auf der Rückseite der Platine](../explore.png)](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=de)
+<a href="https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=de&amp;view=exploded"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../explore.png"><img src="../teardown.webp" width="100%" alt="Explosionsansicht, GPU und Bauteile auf der Rückseite der Platine"></picture></a>
 
 ### In einer Minute ausprobieren
 
 1. Wähle **Tour starten**. Die Tour dauert 2 Minuten und 17 Sekunden und kommt ohne Ton aus.
-2. Pausiere bei etwa **0:42**, wenn sich der Kühlkörper hebt.
-3. Öffne **Bauteile** und suche nach **0408**. Wähle den Keramikkondensator aus, um ihn zu vergrößern.
+2. Pausiere bei etwa [**0:42**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=de&t=42), wenn sich der Kühlkörper hebt.
+3. Öffne **Bauteile** und suche nach [**0408**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=de&t=42&part=0408). Wähle den Keramikkondensator aus, um ihn zu vergrößern.
 4. Klicke auf **Abnehmen**. Eine gestrichelte Linie zeigt den Einbauort. Mit **Einzeln** kannst du die Kontakte genau betrachten.
 5. Wähle **Fortsetzen**. Der Kondensator kehrt an seinen Platz zurück und der Kühlkörper bewegt sich nahtlos weiter.
 

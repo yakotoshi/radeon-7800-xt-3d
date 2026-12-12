@@ -14,13 +14,13 @@ Retirez le carénage et le dissipateur pour découvrir le GPU Navi 32 entouré d
 
 Sélectionnez, retirez et faites pivoter chacune des **2 133 pièces**. Une explication courte présente son rôle et « Fonctionnement » donne plus de détails.
 
-[![Vue éclatée, GPU et composants au dos du circuit imprimé](../explore.png)](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=fr)
+<a href="https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=fr&amp;view=exploded"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../explore.png"><img src="../teardown.webp" width="100%" alt="Vue éclatée, GPU et composants au dos du circuit imprimé"></picture></a>
 
 ### À essayer en une minute
 
 1. Sélectionnez **Lancer la visite**. La visite silencieuse dure 2 minutes et 17 secondes.
-2. Faites une pause vers **0:42** pendant que le dissipateur se soulève.
-3. Ouvrez **Pièces** et cherchez **0408**. Sélectionnez le condensateur céramique pour zoomer.
+2. Faites une pause vers [**0:42**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=fr&t=42) pendant que le dissipateur se soulève.
+3. Ouvrez **Pièces** et cherchez [**0408**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=fr&t=42&part=0408). Sélectionnez le condensateur céramique pour zoomer.
 4. Choisissez **Retirer**. Une ligne pointillée indique l’emplacement initial. Utilisez **Isoler** pour examiner les contacts de près.
 5. Sélectionnez **Reprendre**. Le condensateur revient à sa place et le dissipateur poursuit son mouvement au point où il s’était arrêté.
 

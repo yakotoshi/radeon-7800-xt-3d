@@ -14,13 +14,13 @@ Retira la carcasa y el disipador para descubrir la GPU Navi 32 rodeada de ocho c
 
 Selecciona, retira y gira cualquiera de las **2133 piezas**. Cada una tiene una explicación breve y otra más detallada en «Cómo funciona».
 
-[![Despiece, GPU y componentes del reverso del circuito impreso](../explore.png)](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=es)
+<a href="https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=es&amp;view=exploded"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../explore.png"><img src="../teardown.webp" width="100%" alt="Despiece, GPU y componentes del reverso del circuito impreso"></picture></a>
 
 ### Pruébalo en un minuto
 
 1. Pulsa **Iniciar visita**. La visita sin sonido dura 2 minutos y 17 segundos.
-2. Pausa hacia el minuto **0:42** mientras se levanta el disipador.
-3. Abre **Piezas** y busca **0408**. Selecciona el condensador cerámico para ampliar la vista.
+2. Pausa hacia el minuto [**0:42**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=es&t=42) mientras se levanta el disipador.
+3. Abre **Piezas** y busca [**0408**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=es&t=42&part=0408). Selecciona el condensador cerámico para ampliar la vista.
 4. Pulsa **Retirar**. Una línea de puntos indica dónde va la pieza. Pulsa **Aislar** para ver sus contactos de cerca.
 5. Pulsa **Continuar**. El condensador vuelve a su sitio y el disipador sigue moviéndose desde el mismo punto.
 

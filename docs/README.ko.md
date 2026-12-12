@@ -14,13 +14,13 @@
 
 **부품 2,133개**를 하나씩 선택하고 분리해서 돌려 볼 수 있습니다. 각 부품에 간단한 설명이 있고 ‘작동 원리’를 열면 더 자세히 알아볼 수 있습니다.
 
-[![분해도, GPU, 기판 뒷면의 부품](../explore.png)](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=ko)
+<a href="https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=ko&amp;view=exploded"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../explore.png"><img src="../teardown.webp" width="100%" alt="분해도, GPU, 기판 뒷면의 부품"></picture></a>
 
 ### 1분 체험
 
 1. **투어 시작**을 선택하세요. 소리 없이 2분 17초 동안 진행됩니다.
-2. 방열판이 들리는 **0:42** 무렵에 일시 정지하세요.
-3. **부품**을 열고 **0408**을 검색하세요. 세라믹 커패시터를 선택하면 확대됩니다.
+2. 방열판이 들리는 [**0:42**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=ko&t=42) 무렵에 일시 정지하세요.
+3. **부품**을 열고 [**0408**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=ko&t=42&part=0408)을 검색하세요. 세라믹 커패시터를 선택하면 확대됩니다.
 4. **분리**를 선택하세요. 점선이 원래 자리를 알려 줍니다. **단독 보기**로 접점을 가까이에서 살펴보세요.
 5. **계속**을 선택하세요. 커패시터가 제자리로 돌아가고 방열판은 멈췄던 지점부터 다시 움직입니다.
 

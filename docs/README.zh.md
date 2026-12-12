@@ -14,13 +14,13 @@
 
 **2,133 个零件**都可以选择、拆下和旋转。每个零件都有简短说明，展开“工作原理”还能了解技术细节。
 
-[![分解图、GPU 和电路板背面的元件](../explore.png)](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=zh)
+<a href="https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=zh&amp;view=exploded"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../explore.png"><img src="../teardown.webp" width="100%" alt="分解图、GPU 和电路板背面的元件"></picture></a>
 
 ### 一分钟体验
 
 1. 选择**开始导览**。无声导览全长 2 分 17 秒。
-2. 在 **0:42** 左右，趁散热器正在抬起时暂停。
-3. 打开**零件**，搜索 **0408**。选择该陶瓷电容并放大查看。
+2. 在 [**0:42**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=zh&t=42) 左右，趁散热器正在抬起时暂停。
+3. 打开**零件**，搜索 [**0408**](https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=zh&t=42&part=0408)。选择该陶瓷电容并放大查看。
 4. 选择**拆下**。虚线会标出原来的位置。再用**单独查看**近距离观察触点。
 5. 选择**继续**。电容将回到原位，散热器也会从暂停的位置继续移动。
 
