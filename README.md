@@ -2,7 +2,7 @@
   <a href="docs/README.es.md">Español</a> · <strong>English</strong> · <a href="docs/README.zh.md">简体中文</a> · <a href="docs/README.ja.md">日本語</a> · <a href="docs/README.ko.md">한국어</a> · <a href="docs/README.hi.md">हिन्दी</a> · <a href="docs/README.ru.md">Русский</a> · <a href="docs/README.fr.md">Français</a> · <a href="docs/README.de.md">Deutsch</a> · <a href="docs/README.tr.md">Türkçe</a> · <a href="docs/README.pt.md">Português</a>
 </p>
 
-<a href="https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=en"><img src="cover.png" width="100%" alt="AMD Radeon RX 7800 XT · Interactive 3D teardown"></a>
+<a href="https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=en"><img src="cover.en.png" width="100%" alt="AMD Radeon RX 7800 XT · Interactive 3D teardown"></a>
 
 <p align="center">
   <strong><a href="https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=en">Open 3D model</a></strong> · <a href="https://github.com/yakotoshi/radeon-7800-xt-3d/raw/refs/heads/main/index.html">Download HTML</a> · <a href="#controls">Controls</a> · <a href="#sources">Sources</a>
